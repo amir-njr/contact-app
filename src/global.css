@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --light_them: #d5ecef;
+  --border: #eceff1;
+  --gray:#ECEFF1;
+  --them: #0097a7;
+  --danger: #fb2c36;
+}
+
+body {
+  margin: auto;
+  max-width: 1000px;
+  max-height: 100vh;
+  padding: 10px;
+}
+
+button {
+  @apply cursor-pointer;
+}
